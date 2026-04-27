@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1222341152,
+    "name": "UberDashboard",
+    "description": "A comprehensive and visually stunning Tableau dashboard analyzing a dataset of 50,000 Uber trips across 6 major cities. This project explores key metrics such as trip frequency, revenue distribution, and pricing dynamics to provide actionable insights into urban mobility patterns.",
+    "html_url": "https://github.com/paramkhodiyar/UberDashboard",
+    "language": null,
+    "private": false,
+    "updated_at": "2026-04-27T09:19:30Z",
+    "topics": [],
+    "displayName": "Uber Dashboard",
+    "skills": [
+      "Excel",
+      "Tableau"
+    ],
+    "images": [
+      "https://res.cloudinary.com/dnwqswgka/image/upload/v1777283632/dva_portfolio/of8x60byxxmlwq6b8tb8.png"
+    ],
+    "image_url": "https://res.cloudinary.com/dnwqswgka/image/upload/v1777283632/dva_portfolio/of8x60byxxmlwq6b8tb8.png"
+  },
+  {
+    "id": 1212233388,
+    "name": "SecE_G15_VideoGameSales",
+    "description": "This repository contains the data analysis, cleaning pipeline, exploratory data analysis (EDA), and Tableau dashboard visualizations for the Video Game Sales dataset. This project aims to uncover industry trends, regional market distributions, and the correlation between critic/user scores and global sales.\n",
+    "html_url": "https://github.com/paramkhodiyar/SecE_G15_VideoGameSales",
+    "language": "Jupyter Notebook",
+    "private": false,
+    "updated_at": "2026-04-27T06:26:02Z",
+    "topics": [],
+    "displayName": "Video Game Sales",
+    "skills": [
+      "Excel",
+      "Tableau",
+      "Python"
+    ],
+    "images": [
+      "https://res.cloudinary.com/dnwqswgka/image/upload/v1777283679/dva_portfolio/smxjfnwcvgmf82qgwozn.png",
+      "https://res.cloudinary.com/dnwqswgka/image/upload/v1777283680/dva_portfolio/it7m6hyqoyaavbpxc7mz.png",
+      "https://res.cloudinary.com/dnwqswgka/image/upload/v1777283681/dva_portfolio/fjclckvvbchta7q6rbag.png"
+    ],
+    "image_url": "https://res.cloudinary.com/dnwqswgka/image/upload/v1777283679/dva_portfolio/smxjfnwcvgmf82qgwozn.png"
+  },
+  {
+    "id": 1158889234,
+    "name": "Loan-Analytics-Dashboard",
+    "description": "Developed an interactive Loan Analytics Dashboard to analyze loan applications, borrower profiles, approval trends, and risk patterns using data visualisation techniques.",
+    "html_url": "https://github.com/AnanyaSoni2004/Loan-Analytics-Dashboard",
+    "language": null,
+    "private": false,
+    "updated_at": "2026-02-20T00:46:26Z",
+    "topics": [],
+    "displayName": "Loan Analytics Dashboard",
+    "skills": [
+      "Excel",
+      "Python"
+    ],
+    "images": [
+      "https://res.cloudinary.com/dnwqswgka/image/upload/v1777284821/dva_portfolio/xwwjlh2r5mte11yptsgg.png",
+      "https://res.cloudinary.com/dnwqswgka/image/upload/v1777284822/dva_portfolio/og8pxl0anenfbpayeyi4.png"
+    ],
+    "image_url": "https://res.cloudinary.com/dnwqswgka/image/upload/v1777284821/dva_portfolio/xwwjlh2r5mte11yptsgg.png"
+  }
+]
